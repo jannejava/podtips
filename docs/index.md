@@ -2,6 +2,8 @@
 
 ## Bio min Bio podden
 
+- 2026-12-01: [129. – Utvalda Klassiker med Filmstaden – North by Northwest](bio-min-bio-podden/2026-12-01-129-utvalda-klassiker-med-filmstaden-north-by-northwest.md)
+- 2026-11-26: [128. – Wild Horse Nine, A Dog’s Perfect Christmas och The Third Man](bio-min-bio-podden/2026-11-26-128-wild-horse-nine-a-dogs-perfect-christmas-och-the-third-man.md)
 - 2026-11-20: [127. – Ebenezer, Hope och Cliffhanger](bio-min-bio-podden/2026-11-20-127-ebenezer-hope-och-cliffhanger.md)
 - 2026-11-18: [126. –  Nya James Bond – Specialavsnitt](bio-min-bio-podden/2026-11-18-126-nya-james-bond-specialavsnitt.md)
 - 2026-11-17: [125. – Utvalda Klassiker med Filmstaden – Dirty Harry](bio-min-bio-podden/2026-11-17-125-utvalda-klassiker-med-filmstaden-dirty-harry.md)
@@ -17,6 +19,8 @@
 
 ## You'll Hear It
 
+- 2026-11-30: [A Charlie Brown Christmas - Vince Guaraldi Trio](youll-hear-it/2026-11-30-a-charlie-brown-christmas-vince-guaraldi-trio.md)
+- 2026-11-27: [Emergency Pod: Surprise D’Angelo Release](youll-hear-it/2026-11-27-emergency-pod-surprise-dangelo-release.md)
 - 2026-11-23: [Abbey Road - The Beatles](youll-hear-it/2026-11-23-abbey-road-the-beatles.md)
 - 2026-11-16: [Sunlight - Herbie Hancock](youll-hear-it/2026-11-16-sunlight-herbie-hancock.md)
 - 2026-11-09: [Peak Millennial Jazz?](youll-hear-it/2026-11-09-peak-millennial-jazz.md)
