@@ -20,6 +20,7 @@
 
 ## You'll Hear It
 
+- 2026-12-07: [Fulfillingness' First Finale - Stevie Wonder](youll-hear-it/2026-12-07-fulfillingness-first-finale-stevie-wonder.md)
 - 2026-11-30: [A Charlie Brown Christmas - Vince Guaraldi Trio](youll-hear-it/2026-11-30-a-charlie-brown-christmas-vince-guaraldi-trio.md)
 - 2026-11-27: [Emergency Pod: Surprise D’Angelo Release](youll-hear-it/2026-11-27-emergency-pod-surprise-dangelo-release.md)
 - 2026-11-23: [Abbey Road - The Beatles](youll-hear-it/2026-11-23-abbey-road-the-beatles.md)
