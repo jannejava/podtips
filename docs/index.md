@@ -2,6 +2,7 @@
 
 ## Bio min Bio podden
 
+- 2026-12-11: [#131. – The Hunger Games, The Man with the Bag och Evil Dead 2](bio-min-bio-podden/2026-12-11-131-the-hunger-games-the-man-with-the-bag-och-evil-dead-2.md)
 - 2026-12-04: [130. – You Can See Everything, The Mosquito Bowl och Jönssonligan får Guldfeber](bio-min-bio-podden/2026-12-04-130-you-can-see-everything-the-mosquito-bowl-och-jonssonligan-far-guldfeber.md)
 - 2026-12-01: [129. – Utvalda Klassiker med Filmstaden – North by Northwest](bio-min-bio-podden/2026-12-01-129-utvalda-klassiker-med-filmstaden-north-by-northwest.md)
 - 2026-11-26: [128. – Wild Horse Nine, A Dog’s Perfect Christmas och The Third Man](bio-min-bio-podden/2026-11-26-128-wild-horse-nine-a-dogs-perfect-christmas-och-the-third-man.md)
