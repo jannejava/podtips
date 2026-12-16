@@ -45,6 +45,7 @@
 
 ## Börsens Finest
 
+- 2026-12-16: [Avsnitt 81 - Brevet till Longterms](borsens-finest/2026-12-16-avsnitt-81-brevet-till-longterms.md)
 - 2026-12-09: [Avsnitt 80 - Baby Buffett](borsens-finest/2026-12-09-avsnitt-80-baby-buffett.md)
 - 2026-12-02: [Avsnitt 79 - Petad på Handels](borsens-finest/2026-12-02-avsnitt-79-petad-pa-handels.md)
 - 2026-11-25: [Avsnitt 78 - Absolut gehör på börsen](borsens-finest/2026-11-25-avsnitt-78-absolut-gehor-pa-borsen.md)
