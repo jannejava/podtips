@@ -22,6 +22,7 @@
 
 ## You'll Hear It
 
+- 2026-12-21: [What Christmas Music Gets Right About Songwriting, with Broken Record](youll-hear-it/2026-12-21-what-christmas-music-gets-right-about-songwriting-with-broken-record.md)
 - 2026-12-14: [The Jazz Hiding in Pop Music](youll-hear-it/2026-12-14-the-jazz-hiding-in-pop-music.md)
 - 2026-12-07: [Fulfillingness' First Finale - Stevie Wonder](youll-hear-it/2026-12-07-fulfillingness-first-finale-stevie-wonder.md)
 - 2026-11-30: [A Charlie Brown Christmas - Vince Guaraldi Trio](youll-hear-it/2026-11-30-a-charlie-brown-christmas-vince-guaraldi-trio.md)
