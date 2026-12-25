@@ -2,6 +2,7 @@
 
 ## Bio min Bio podden
 
+- 2026-12-25: [133. – Doomsday, Dune 3 och Miller's Crossing](bio-min-bio-podden/2026-12-25-133-doomsday-dune-3-och-millers-crossing.md)
 - 2026-12-18: [132. – I Play Rocky, In a Holidaze och Before Sunrise](bio-min-bio-podden/2026-12-18-132-i-play-rocky-in-a-holidaze-och-before-sunrise.md)
 - 2026-12-11: [#131. – The Hunger Games, The Man with the Bag och Evil Dead 2](bio-min-bio-podden/2026-12-11-131-the-hunger-games-the-man-with-the-bag-och-evil-dead-2.md)
 - 2026-12-04: [130. – You Can See Everything, The Mosquito Bowl och Jönssonligan får Guldfeber](bio-min-bio-podden/2026-12-04-130-you-can-see-everything-the-mosquito-bowl-och-jonssonligan-far-guldfeber.md)
